@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "repositories": [
   {
    "name": ".github",
@@ -600,6 +600,11 @@
    "name": "busybox-app",
    "owner": "psehgaft",
    "url": "https://github.com/psehgaft/busybox-app"
+  },
+  {
+   "name": "cactus",
+   "owner": "psehgaft",
+   "url": "https://github.com/psehgaft/cactus"
   },
   {
    "name": "camel-examples",

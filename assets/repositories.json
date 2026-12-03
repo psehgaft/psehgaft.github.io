@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "repositories": [
   {
    "name": ".github",
@@ -140,6 +140,11 @@
    "name": "ansible-acm",
    "owner": "psehgaft",
    "url": "https://github.com/psehgaft/ansible-acm"
+  },
+  {
+   "name": "ansible-aide",
+   "owner": "psehgaft",
+   "url": "https://github.com/psehgaft/ansible-aide"
   },
   {
    "name": "ansible-append-list",

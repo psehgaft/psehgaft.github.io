@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "repositories": [
   {
    "name": ".github",
@@ -2665,6 +2665,11 @@
    "name": "psehgaft",
    "owner": "psehgaft",
    "url": "https://github.com/psehgaft/psehgaft"
+  },
+  {
+   "name": "psehgaft-software-factory",
+   "owner": "psehgaft",
+   "url": "https://github.com/psehgaft/psehgaft-software-factory"
   },
   {
    "name": "psehgaft.github.io",
